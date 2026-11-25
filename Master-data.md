@@ -5,12 +5,11 @@ the rest of the product uses — as four lists side by side: `Departments`,
 `Sub-departments`, `Locations` and `Positions`. The page uses the whole window and lays
 the four lists out as cards.
 
-- **`Departments`** — the big blocks of the house: `Beleuchtung`, `Ton`, `Bühne`.
-- **`Sub-departments`** — the subdivision inside a department: `Beleuchtung → Podium`,
-  `Beleuchtung → Großes Haus`.
-- **`Positions`** — the job: `Meister`, `Stellwerker`, `Oberbeleuchter`, `Beleuchter`.
-- **`Locations`** — the houses of the disposition: `Großes Haus`, `Podium`, `Podium.bar`,
-  `Oberes Foyer`.
+- **`Departments`** — the big blocks of the house: `<department>`.
+- **`Sub-departments`** — the subdivision inside a department: `<sub-department>` belongs
+  to `<department>`.
+- **`Positions`** — the job: `<position>`.
+- **`Locations`** — the houses of the disposition: `<location>`.
 
 ## What depends on what
 
@@ -20,9 +19,9 @@ employee mask only offers the sub-departments of the department chosen beside it
 person never ends up in a department they are not in.
 
 **A location belongs to the sub-department that works there.** Each row of `Locations`
-carries a selector with `— all sub-departments —` or one of them. The bindings of the
-theatre look like this: `Podium → Podium`, `Oberes Foyer → Großes Haus`. The generator
-only plans employees **of that sub-department** into the demand of the house; the
+carries a selector with `— all sub-departments —` or one of them. A binding names a
+sub-department, and the location then belongs to the department of that sub-department. The
+generator only plans employees **of that sub-department** into the demand of the house; the
 department above it does not count. Without a binding every employee may work there. A
 person without a sub-department is planned by hand only.
 
@@ -55,18 +54,18 @@ most 100 characters.
 A click on the **name of a location row** on the duty board — or on `⚙` of a row that the
 board typed itself — opens its `Settings`. There:
 
-**`Foreman needed`** — on by default. Cleared, the house is run without a foreman:
-neither the demand derived from the disposition nor the generator plans the position
-`Meister` there, and a demand row that was entered by hand is dropped instead of becoming
-a gap.
+**`Foreman needed`** — on by default. Cleared, the house is run without a foreman: neither
+the demand derived from the disposition nor the generator plans the foreman position there,
+and a demand row that was entered by hand is dropped instead of becoming a gap. The module
+knows exactly one name for that position — `Meister`; a house that spells its foreman
+differently will not be recognised.
 
-**The flags of that house** — which crew a `Vst` (performance), `Probe` (rehearsal) or
-`TE` (technical set-up) needs **in this location**. Every flag carries one row per
-position and the number of people: `Meister 1`, `Oberbeleuchter 1`, `Beleuchter 2`. `*`
-stands for "any position" and reads `not relevant` in the mask. `Presets` creates the
-flags of the theatre's legend with their default numbers for every location; `New` and
-`Delete` maintain the code itself (1–20 characters, unique regardless of case) and the
-name behind it (`Vst` → `Vorstellung`).
+**The flags of that house** — which crew a `<flag>` needs **in this location**. Every flag
+carries one row per position and the number of people, for example `<position> 1` and
+`<position> 2`. `*` stands for "any position" and reads `not relevant` in the mask.
+`Presets` creates a starter set of flags with their numbers for every location; `New` and
+`Delete` maintain the code itself (1–20 characters, unique regardless of case) and the name
+behind it.
 
 A house that has no rows for a flag shows up in the demand of the day as
 `flag without staffing`, so an empty house is named instead of staying silent.

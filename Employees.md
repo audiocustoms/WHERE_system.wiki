@@ -63,17 +63,17 @@ right out deliberately — it is the only place where this data is visible.
 
 The number comes from the number series of the installation, is suggested by the mask from
 `1001` upwards and also appears under `Admin → Number series`. You may type your own
-number; the series continues after the highest one used (a `P-1001` counts as 1001), so
-the same number is not offered twice. If the field stays empty, the application assigns the
-next number when it saves.
+number; the series continues after the highest number in use, so the same number is not
+offered twice. If the field stays empty, the application assigns the next number when it
+saves.
 
 ## Employee and account
 
 An employee can be the person behind an account of the user administration. In
 `Admin → User management` the row `Employee list` appears below `Login name` as soon
 as the personnel product is installed. Picking an employee fills the mask: the login name
-as *first letter of the first name, dot, last name* (`m.apolloni`), the full name, the user
-short name from the initials, the function from the position, telephone, mobile and e-mail.
+as *initial of the first name, dot, last name*, the full name, the user short name from the
+initials, the function from the position, telephone, mobile and e-mail.
 One account belongs to one employee; a second employee that names the same account takes it
 over from the first. Deleting the account takes the link away too — the personnel file
 itself stays.

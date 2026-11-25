@@ -12,7 +12,7 @@ The window shows one block per shift, and inside a block one row per position:
 
 | Column | Meaning |
 | --- | --- |
-| `Position` | the job (`Meister`, `Oberbeleuchter`, `Beleuchter`) or `not relevant` |
+| `Position` | a `<position>` of the master data, or `not relevant` |
 | `Demand` | how many people are needed |
 | `Planned` | how many of them already stand in that shift, red while it stays below the demand |
 
@@ -54,15 +54,15 @@ hand, not copied.
 
 **A named position** is filled only by employees of that position.
 
-**`not relevant`** counts the employees of the shift that no named row claims. With
-`1 Meister` and `1 not relevant`, a shift of two Meister and one Beleuchter fills both
-rows. Under such a row the window names the employee with the fewest hours of the month who
-is still free that day — `Suggestion (fewest hours)`. It is a hint, not an assignment:
-only `Generate duty plan` writes a cell without a click.
+**`not relevant`** counts the employees of the shift that no named row claims. A
+`<position>` row asking for 2 and a `not relevant` row asking for 1 are both filled by a
+shift of three people of that position. Under such a row the window names the employee with
+the fewest hours of the month who is still free that day — `Suggestion (fewest hours)`. It
+is a hint, not an assignment: only `Generate duty plan` writes a cell without a click.
 
 A row that a house binds carries its location as a small chip next to the position
-(`Meister · Podium`) — the sub-department of that house is then the only one who can fill
-it.
+(`<position> · <location>`) — the sub-department of that house is then the only one who can
+fill it.
 
 ## Excluding positions from a shift
 

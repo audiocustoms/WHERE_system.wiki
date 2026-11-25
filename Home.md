@@ -43,6 +43,11 @@ English labels. Rights, flag codes, department and location names and the column
 the exchange sheets keep their German names: they are data of the installation, not labels
 of the interface.
 
+**Empty installation.** The manual is written as for a database with no data of its own.
+Wherever an example needs a record, it stands in angle brackets: `<department>`,
+`<sub-department>`, `<position>`, `<location>`, `<shift>`, `<flag>`, `<employee>`.
+Nothing here assumes names, codes or numbers of a particular house.
+
 **The same paths.** `Admin → …` is master data and settings and asks for the
 administrative right. A product's working pages live under their own path and check their
 own right.

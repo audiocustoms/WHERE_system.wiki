@@ -18,14 +18,15 @@ two switches need a federal state; without one the page says so instead of impor
 
 `Check and load` saves the settings and calls the source for the chosen year. The result
 line names the year, the state and what was taken over — for example
-`2026: 9 public holidays, 3 regional holidays, 4 school holiday periods loaded (Bayern).`
+`2026: 9 public holidays, 3 regional holidays, 4 school holiday periods loaded (<state>).`
+
 If one of the sources does not answer, the other lists are still stored and the missing one
 is named; only when nothing could be loaded does the page report a failure.
 
 The source is [OpenHolidays](https://openholidaysapi.org) — free, without a key, with the
-names in German (`1. Weihnachtsfeiertag`, `Osterferien`). An import replaces the rows of
-that year; a list whose source failed keeps what it had. Switching an import off stops
-future ones — what is already stored stays.
+names in German, as the theatre uses them on the board. An import replaces the rows of that
+year; a list whose source failed keeps what it had. Switching an import off stops future
+ones — what is already stored stays.
 
 ## What the board shows
 

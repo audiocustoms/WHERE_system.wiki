@@ -80,8 +80,8 @@ writes them): an unknown personnel number, an unknown shift, a day the month doe
 
 - `Target` is the contract: weekly hours spread over the working days a week, over the working
   days of the shown month. Without weekly hours the column shows `—`.
-- `Actual` adds the plan: shifts and free time windows with their break, vacation and sick days
-  with the hours set in `Vacation and sickness`.
+- `Actual` adds the plan: shifts and time windows entered by hand with their break, vacation
+  and sick days with the hours set in `Vacation and sickness`.
 - `+/−` counts from the day in `Hours account` (`Plus/minus hours count from`) to the end of
   the shown month.
 

@@ -38,13 +38,13 @@ Every page is built the same way:
 2. an empty row,
 3. the row of the dates again, with the columns `Target` | `Actual` | `+/-`,
 4. the **staff in the order of the board** — a thick line wherever the position changes, so
-   `Meister`, `Stellwerker` and `Oberbeleuchter` stand apart. Each row carries the name and
+   the positions stand apart. Each row carries the name and
    the hours, and below them `Position · Department · Sub-department`; the name column carries
    the tint of the sub-department (or of the department when it has none),
 5. the footer with the legend of the shifts and the page number.
 
-A day cell carries the short name and the time of the shift (`F - 08:00–15:30`,
-`07:30–16:00` for a free time window, `Sick` without a time), the colour of the shift
+A day cell carries the short name and the time of the shift (`<short name> - 08:00–15:30`),
+`07:30–16:00` for a time window entered by hand, `Sick` without a time, the colour of the shift
 behind it and — on a second line — the note of the cell. The disposition block shrinks its
 font on a full calendar, but never takes more than 40 % of the sheet: the staff always fits.
 
@@ -79,7 +79,7 @@ of the view that carry an e-mail address; a checkmark chooses them, `Send` mails
 their own calendar of the month.
 
 - One event per shift, with the real times (a shift that ends before it starts runs past
-  midnight); a free day is a whole day.
+  midnight); a day off is a whole day.
 - Sending the same month again corrects the entries instead of doubling them.
 - The mail goes from the e-mail account of the signed-in user. Without a configured account
   the window says `No email account is set up for this user.`

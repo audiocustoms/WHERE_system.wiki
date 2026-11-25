@@ -14,8 +14,8 @@ the rules are changed by the administration only.
 
 | Field | Meaning |
 | --- | --- |
-| `Name` | the label of the shift (`Early shift`, `Late shift`) |
-| `Short name` | the short code on the board and on the paper (`F`, `S-WE`, `FT`) |
+| `Name` | the label of the shift |
+| `Short name` | the short code on the board and on the sheet |
 | `From (24 h)`, `To (24 h)` | the window; an end before the start runs past midnight |
 | `Break (min)` | the break inside the shift |
 | `Kind` | `Early`, `Late`, `Intermediate` or `Day off` |
@@ -31,12 +31,14 @@ shorter than the shift.
 **`Kind` — the band.** `Early` and `Late` are the two halves of the day and the basis of the
 rotation. `Intermediate` marks the intermediate shifts: an emergency means for days where
 neither half fits, never a target of the derived demand. `Day off` closes the times and the
-break — a free day is not a shift but a day off: it counts 0 hours, takes no demand, ends a
-run of working days and starts the rest rules again.
+break — that entry is not a shift but a day off: it counts 0 hours, takes no demand, ends a
+run of working days and starts the rest rules again. The generator writes such a day into
+every day that has no cell, and it needs the entry for that; see
+[Generating a plan](/audiocustoms/WHERE_system/wiki/Generator).
 
 **Weekend.** Saturday and Sunday take no regular late shift. A late shift may be worked
-there only when its name or its short name carries the marker `WE` (`S-WE`, `S-WE-AZ`).
-Early shifts and intermediate shifts are free.
+there only when its name or its short name carries the marker `WE`. Early shifts and
+intermediate shifts are free.
 
 **Apprentices.** A shift with `apprentices only` accepts apprentices only; writing anybody else
 into it is refused. The other way round stays open: an apprentice may work a regular shift
@@ -61,7 +63,7 @@ How many people a day needs is **not** part of a shift — that is asked of the 
 **The rotation.** The first worked day of a band starts a block; for the set number of days
 the other band is no choice for that employee. The board greys such a shift out and marks it
 with `· stays (14 days)`; the generator leaves the row open instead of switching the person
-and reports it as a gap. A free day does not end a block, an intermediate shift neither
+and reports it as a gap. A day off does not end a block, an intermediate shift neither
 starts nor ends one.
 
 ## Breaks

@@ -16,7 +16,7 @@ always shows **one month**.
   on a day jumps to its month. Today and the days of the period are marked.
 - `Show department` narrows the board to one department: the houses of that department,
   their disposition, their demand and the employees of that department. The button then
-  carries the choice (`Show department · Beleuchtung`); a reload starts at `all`. It can
+  carries the choice (`Show department · <department>`); a reload starts at `all`. It can
   only take away, never add — what a group may not see stays hidden.
 - `Hide` hides single locations of the moment: a window lists every location the
   account may see, all ticked. Unticking one hides its row at once and the button counts
@@ -45,7 +45,7 @@ in three columns — `Target`, `Actual` and `+/−` — and below the name stand
   week, counted over the working days of the shown month. Employees without weekly hours
   show `—`.
 - `Actual` — what the plan of the month adds up: every shift with its window minus its break,
-  every free time window the same way, every vacation and sick day with the hours set in the
+  every time window entered by hand the same way, every vacation and sick day with the hours set in the
   rules.
 - `+/−` — the difference `Actual − Target` from the start of the hours account
   (`Plus/minus hours count from`) to the shown month.
@@ -64,7 +64,7 @@ sub-department — or of their department when the sub-department has none. A lo
 its disposition row in the same way.
 
 **Rows of their own** — besides the houses of the master data the board carries disposition
-rows with a typed name (`Technik`, `Bühne links`). `+` beside `Sticky | Scroll` adds one at
+rows with a typed name. `+` beside `Sticky | Scroll` adds one at
 the end; the name is edited in place, `⚙` opens its settings, `−` removes the row with its
 events. Such a row behaves like a house in everything: it takes events, it has
 `Foreman needed` and the staffing of every flag, and its events reach the demand and the
@@ -78,9 +78,10 @@ net hours, plus `Free entry …`, `Sick (K)`, `Vacation (U)`, and `not assigned`
 clear the cell. The header of the menu names the day and the employee and stays on top while
 a long list scrolls.
 
-After choosing, the cell shows `<short name> - <start>–<end>` (for example `F - 08:00–15:30`),
-`08:00–14:00` for a free time, `Sick (K)`, `Vacation (U)` or `—` for nothing. A change saves
-immediately; if the application refuses, the cell goes back.
+After choosing, the cell shows `<short name> - <start>–<end>` (for example
+`<short name> - 08:00–15:30`), `08:00–14:00` for a time window entered by hand, `Sick (K)`,
+`Vacation (U)` or `—` for nothing. A change saves immediately; if the application refuses,
+the cell goes back.
 
 A shift the rotation forbids is greyed out in the menu and marked `· stays (14 days)`; a
 shift that excludes the employee's position is marked `· Position excluded`.
@@ -105,7 +106,8 @@ One entry per employee and day: writing again replaces the cell, clearing delete
 
 ## The footer
 
-`Assigned` counts, per day, how many employees are in a shift or a free time window — sick
+`Assigned` counts, per day, how many employees are in a shift or in a time window entered
+by hand — sick
 and vacation do not count. Sundays are highlighted.
 
 ## Messages

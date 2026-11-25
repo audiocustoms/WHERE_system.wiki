@@ -27,13 +27,13 @@ has already read the new plan and the `Actual` hours follow.
 ## What it does, in order
 
 1. **It reads the demand of each day** — what the planner stored for that day, or what the
-   disposition asks for when nothing was stored. An imported PeM month is therefore enough
-   to plan it.
+   disposition asks for when nothing was stored. An imported month of the scheduling
+   software is therefore enough to plan it.
 2. **It fills the rows day by day, in rounds.** Inside a day every row gets one employee
    before any row gets a second one, so the early and the late shift of a position are
-   staffed before one of them is doubled — that is the counter shift: if one Oberbeleuchter
-   works late, the other works early or is off. Inside a row the named positions come before
-   `not relevant`.
+   staffed before one of them is doubled — that is the counter shift: if one employee of a
+   position works late, the next one of that position works early or is off. Inside a row
+   the named positions come before `not relevant`.
 3. **It respects the rotation**: an employee in a running block keeps that band and is left
    for the other one, so a row that somebody else could fill does not force a switch. In the
    last days of a block it may switch, if the row cannot be staffed otherwise — the rest
@@ -46,12 +46,15 @@ has already read the new plan and the `Actual` hours follow.
    employee with `not automatically schedulable`, a position the shift excludes, a holiday
    while holiday work is off, Sunday work while it is off, a house whose sub-department has
    nobody on staff.
-7. **It writes the free days.** After the demand, every day of the period without a cell
-   becomes a free day (`FT`) — Sundays and public holidays, and the compensation day after a
-   worked Sunday, as `SoFT`. They count no hours and take no demand; their number appears in
-   the result.
+7. **It writes the days off.** After the demand, every day of the period without a cell
+   becomes a day off. That is the catalogue entry of the band `Day off` whose short name is
+   `FT` — a fact the generator relies on: **`FT` must exist as the short name of a day-off
+   entry, otherwise the generator writes no day off at all.** A Sunday or a public holiday,
+   and the compensation day after a worked Sunday, take the day-off entry with the short
+   name `SoFT` when one exists. They count no hours and take no demand; their number
+   appears in the result.
 8. **It closes the hours balance.** An employee short of their contract hours gets extra
-   shifts on free days the rules allow, chosen so that the deficit ends closest to zero.
+   shifts on the days off the rules allow, chosen so that the deficit ends closest to zero.
    Extra shifts count in the band of the running block, so an extra day does not start a
    rhythm that the next planned day contradicts.
 
@@ -75,10 +78,9 @@ does not allow another duty.
 
 - Cells written by hand stay, unless `Replace shifts that are already planned` is ticked — and
   even then only the worked shift cells are rebuilt.
-- Sick days, vacation and free time windows are never touched, not even with `Replace
-  shifts that are already planned`.
-- Notes under a cell stay.
-- A day that already carries a cell — a free day written by hand included — is not planned
+- Sick days, vacation and time windows entered by hand are never touched, not even with `Replace
+  shifts that are already planned`.- Notes under a cell stay.
+- A day that already carries a cell — a day off written by hand included — is not planned
   onto: a person set aside by hand stays aside.
 
 ## After the run

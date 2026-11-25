@@ -69,7 +69,7 @@ one first asks for the month:
 
 | Option | What it removes |
 | --- | --- |
-| `Reset shifts` | every shift, free time window and vacation of that month — free days included. Sick days stay: they are a record of the personnel file, not a part of the plan |
+| `Reset shifts` | every shift, every time window entered by hand and every vacation of that month — the days off included. Sick days stay: they are a record of the personnel file, not a part of the plan |
 | `Reset disposition` | every event of that month |
 
 The page names the result (`12 shifts removed in November 2026.`). A month without
