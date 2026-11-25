@@ -44,7 +44,7 @@ as well — which is why the planner can write the apprentice's days by hand bef
 generator fills the rest.
 
 How many people a day needs is **not** part of a shift — that is asked of the day, see
-[Staffing demand](/audiocustoms/WHERE_system/wiki/are-my-people/Demand).
+[Staffing demand](/audiocustoms/WHERE_system/wiki/Demand).
 
 ## Ruhezeit und Arbeitszeit
 
@@ -110,7 +110,7 @@ and adds to the `Ist` time of the month (default 8,00 h each). `Farbe Urlaub` an
 
 ## Feiertage und Ferien
 
-See [Holidays and school holidays](/audiocustoms/WHERE_system/wiki/are-my-people/Holidays) — three import switches, a
+See [Holidays and school holidays](/audiocustoms/WHERE_system/wiki/Holidays) — three import switches, a
 `Bundesland`, `Prüfen und laden`, two display switches and two colours.
 
 ## Where the rules apply

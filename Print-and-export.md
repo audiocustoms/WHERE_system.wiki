@@ -70,7 +70,7 @@ and the format: `CSV`, `XLSX` or `PDF`.
 - **PDF** is the printed sheet itself, one page per week, with the same tints.
 
 The scopes are the same files that can be imported again — see
-[Exchanging a month](/audiocustoms/WHERE_system/wiki/are-my-people/Month-exchange).
+[Exchanging a month](/audiocustoms/WHERE_system/wiki/Month-exchange).
 
 ## Sending the plan to the staff
 

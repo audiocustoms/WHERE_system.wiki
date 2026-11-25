@@ -33,7 +33,7 @@ department, sub-department, position, location, cost centre, the supervisor and 
 
 `Abteilung`, `Unterabteilung`, `Position` and `Standort` are selections over the master
 data, in the order maintained there, with `—` for "none"
-([master data](/audiocustoms/WHERE_system/wiki/are-my-people/Master-data)). A value that no longer stands in the master
+([master data](/audiocustoms/WHERE_system/wiki/Master-data)). A value that no longer stands in the master
 data stays selectable, so opening and saving the mask never drops it.
 
 Above the `Status` switch sits `Mitarbeiterart` / `Auszubildende/r` — it decides whether
@@ -84,4 +84,4 @@ An account that is not linked to anybody shows `Benutzer nicht mit Personal verl
 
 `Import / Export` on the employee list writes the whole personnel file as a sheet and reads
 it back, with a preview and without deleting anything. The columns and the rules are
-described in [Exchanging master data](/audiocustoms/WHERE_system/wiki/are-my-people/Master-data-exchange).
+described in [Exchanging master data](/audiocustoms/WHERE_system/wiki/Master-data-exchange).

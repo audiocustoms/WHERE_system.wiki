@@ -25,7 +25,7 @@ The window shows one block per shift, and inside a block one row per position:
 Two sources meet here:
 
 **`Bedarf aus der Dispo`** — the demand the events of the day ask for. Every event adds the
-crew of its flag (see [Disposition and flags](/audiocustoms/WHERE_system/wiki/are-my-people/Disposition)) to the shift that
+crew of its flag (see [Disposition and flags](/audiocustoms/WHERE_system/wiki/Disposition)) to the shift that
 serves it best. When the events of a day ask for something, the window offers to take it
 over; the numbers become binding with `Speichern`.
 

@@ -27,7 +27,7 @@ department above it does not count. Without a binding every employee may work th
 person without a sub-department is planned by hand only.
 
 **The employee's department decides what a dispatcher sees** — see
-[Rights and visibility](/audiocustoms/WHERE_system/wiki/are-my-people/Rights).
+[Rights and visibility](/audiocustoms/WHERE_system/wiki/Rights).
 
 ## Maintaining a list
 
@@ -71,7 +71,7 @@ name behind it (`Vst` → `Vorstellung`).
 A house that has no rows for a flag shows up in the demand of the day as
 `Flag ohne Besetzung`, so an empty house is named instead of staying silent.
 
-The full picture: [Disposition and flags](/audiocustoms/WHERE_system/wiki/are-my-people/Disposition).
+The full picture: [Disposition and flags](/audiocustoms/WHERE_system/wiki/Disposition).
 
 ## Who may do what
 

@@ -4,7 +4,7 @@
 
 The product is not installed, or the account has no right for it. `Admin → Modulverwaltung`
 shows whether `WHERE - are my people?` is installed; the rights are in
-`Admin → Benutzerverwaltung` (see [Rights and visibility](/audiocustoms/WHERE_system/wiki/are-my-people/Rights)).
+`Admin → Benutzerverwaltung` (see [Rights and visibility](/audiocustoms/WHERE_system/wiki/Rights)).
 
 An account that may not read the board but may read the personnel file lands on the employee
 list at the start.

@@ -25,9 +25,9 @@ always shows **one month**.
 - `Sticky | Scroll` decides whether the disposition rows stay under the dates while the
   staff scrolls (`Sticky`) or scroll with it (`Scroll`). The choice is remembered.
 - `Import / Export`, `Drucken` and `Dienstplan generieren` sit on the right — see
-  [Exchanging a month](/audiocustoms/WHERE_system/wiki/are-my-people/Month-exchange),
-  [Printing and export](/audiocustoms/WHERE_system/wiki/are-my-people/Print-and-export) and
-  [Generating a plan](/audiocustoms/WHERE_system/wiki/are-my-people/Generator).
+  [Exchanging a month](/audiocustoms/WHERE_system/wiki/Month-exchange),
+  [Printing and export](/audiocustoms/WHERE_system/wiki/Print-and-export) and
+  [Generating a plan](/audiocustoms/WHERE_system/wiki/Generator).
 
 ## The legend
 
@@ -117,8 +117,8 @@ themselves after ten seconds, so the board keeps its height.
 
 The usual run of a month:
 
-1. import the disposition ([Disposition](/audiocustoms/WHERE_system/wiki/are-my-people/Disposition)),
-2. look at the demand of the days ([Staffing demand](/audiocustoms/WHERE_system/wiki/are-my-people/Demand)),
-3. generate ([Generating a plan](/audiocustoms/WHERE_system/wiki/are-my-people/Generator)) or plan by hand,
+1. import the disposition ([Disposition](/audiocustoms/WHERE_system/wiki/Disposition)),
+2. look at the demand of the days ([Staffing demand](/audiocustoms/WHERE_system/wiki/Demand)),
+3. generate ([Generating a plan](/audiocustoms/WHERE_system/wiki/Generator)) or plan by hand,
 4. correct on the board,
-5. print or export ([Printing and export](/audiocustoms/WHERE_system/wiki/are-my-people/Print-and-export)).
+5. print or export ([Printing and export](/audiocustoms/WHERE_system/wiki/Print-and-export)).

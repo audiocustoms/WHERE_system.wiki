@@ -59,7 +59,7 @@ start or end.
 ## Scope `Dispo (PeM)`
 
 The third scope takes the xlsx export of the scheduling software. It is described in
-[Disposition and flags](/audiocustoms/WHERE_system/wiki/are-my-people/Disposition).
+[Disposition and flags](/audiocustoms/WHERE_system/wiki/Disposition).
 
 ## After the import
 

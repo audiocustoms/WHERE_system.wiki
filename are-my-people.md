@@ -28,18 +28,18 @@ same database and the same tenants: nothing is copied, nothing is entered twice.
 
 ## The order of the first setup
 
-1. [Departments, sub-departments, positions and locations](/audiocustoms/WHERE_system/wiki/are-my-people/Master-data) —
+1. [Departments, sub-departments, positions and locations](/audiocustoms/WHERE_system/wiki/Master-data) —
    the words the rest of the product uses.
-2. [Shifts and planning rules](/audiocustoms/WHERE_system/wiki/are-my-people/Shifts-and-rules) — what a shift is in this
+2. [Shifts and planning rules](/audiocustoms/WHERE_system/wiki/Shifts-and-rules) — what a shift is in this
    house, and the limits the plan has to keep.
-3. [Holidays](/audiocustoms/WHERE_system/wiki/are-my-people/Holidays) — imported once per year, from a public source.
-4. [Employees](/audiocustoms/WHERE_system/wiki/are-my-people/Employees) — the personnel file.
-5. [Disposition](/audiocustoms/WHERE_system/wiki/are-my-people/Disposition) — the events of the month, imported from the
+3. [Holidays](/audiocustoms/WHERE_system/wiki/Holidays) — imported once per year, from a public source.
+4. [Employees](/audiocustoms/WHERE_system/wiki/Employees) — the personnel file.
+5. [Disposition](/audiocustoms/WHERE_system/wiki/Disposition) — the events of the month, imported from the
    scheduling system or typed by hand.
-6. [Staffing demand](/audiocustoms/WHERE_system/wiki/are-my-people/Demand) — how many people a day needs, per shift and
+6. [Staffing demand](/audiocustoms/WHERE_system/wiki/Demand) — how many people a day needs, per shift and
    position.
-7. [The duty plan](/audiocustoms/WHERE_system/wiki/are-my-people/Duty-board) — by hand or [generated](/audiocustoms/WHERE_system/wiki/are-my-people/Generator).
-8. [Printing and export](/audiocustoms/WHERE_system/wiki/are-my-people/Print-and-export) — the sheet for the notice board,
+7. [The duty plan](/audiocustoms/WHERE_system/wiki/Duty-board) — by hand or [generated](/audiocustoms/WHERE_system/wiki/Generator).
+8. [Printing and export](/audiocustoms/WHERE_system/wiki/Print-and-export) — the sheet for the notice board,
    the file for the next machine, the calendar for the staff.
 
 Steps 1 to 3 are done once. From then on a month is: import the disposition, check the
@@ -50,22 +50,22 @@ demand, generate (or plan by hand), check, print.
 The plan is not a calendar of names. Behind every cell stands the same body of rules:
 rest periods, working time, days in a row, days off, Sundays, holidays, the rotation
 between early and late, and the apprentice rule. They are set once in
-[Shifts and planning rules](/audiocustoms/WHERE_system/wiki/are-my-people/Shifts-and-rules) and are then checked wherever
+[Shifts and planning rules](/audiocustoms/WHERE_system/wiki/Shifts-and-rules) and are then checked wherever
 a cell is written — by a series, by the generator, and once more before the plan leaves
 the house.
 
 ## Pages in this manual
 
-- [Employees](/audiocustoms/WHERE_system/wiki/are-my-people/Employees)
-- [Department, position, location](/audiocustoms/WHERE_system/wiki/are-my-people/Master-data)
-- [Shifts and planning rules](/audiocustoms/WHERE_system/wiki/are-my-people/Shifts-and-rules)
-- [Holidays and school holidays](/audiocustoms/WHERE_system/wiki/are-my-people/Holidays)
-- [The duty plan](/audiocustoms/WHERE_system/wiki/are-my-people/Duty-board)
-- [Disposition and flags](/audiocustoms/WHERE_system/wiki/are-my-people/Disposition)
-- [Staffing demand](/audiocustoms/WHERE_system/wiki/are-my-people/Demand)
-- [Generating a plan](/audiocustoms/WHERE_system/wiki/are-my-people/Generator)
-- [Printing and export](/audiocustoms/WHERE_system/wiki/are-my-people/Print-and-export)
-- [Exchanging a month](/audiocustoms/WHERE_system/wiki/are-my-people/Month-exchange)
-- [Exchanging master data](/audiocustoms/WHERE_system/wiki/are-my-people/Master-data-exchange)
-- [Rights and visibility](/audiocustoms/WHERE_system/wiki/are-my-people/Rights)
-- [Questions and problems](/audiocustoms/WHERE_system/wiki/are-my-people/FAQ)
+- [Employees](/audiocustoms/WHERE_system/wiki/Employees)
+- [Department, position, location](/audiocustoms/WHERE_system/wiki/Master-data)
+- [Shifts and planning rules](/audiocustoms/WHERE_system/wiki/Shifts-and-rules)
+- [Holidays and school holidays](/audiocustoms/WHERE_system/wiki/Holidays)
+- [The duty plan](/audiocustoms/WHERE_system/wiki/Duty-board)
+- [Disposition and flags](/audiocustoms/WHERE_system/wiki/Disposition)
+- [Staffing demand](/audiocustoms/WHERE_system/wiki/Demand)
+- [Generating a plan](/audiocustoms/WHERE_system/wiki/Generator)
+- [Printing and export](/audiocustoms/WHERE_system/wiki/Print-and-export)
+- [Exchanging a month](/audiocustoms/WHERE_system/wiki/Month-exchange)
+- [Exchanging master data](/audiocustoms/WHERE_system/wiki/Master-data-exchange)
+- [Rights and visibility](/audiocustoms/WHERE_system/wiki/Rights)
+- [Questions and problems](/audiocustoms/WHERE_system/wiki/FAQ)

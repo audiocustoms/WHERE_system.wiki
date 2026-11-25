@@ -105,11 +105,11 @@ it is dropped instead of becoming a gap.
 
 ## Where the disposition is used
 
-- **The demand of a day** is derived from it — see [Staffing demand](/audiocustoms/WHERE_system/wiki/are-my-people/Demand).
+- **The demand of a day** is derived from it — see [Staffing demand](/audiocustoms/WHERE_system/wiki/Demand).
 - **The generator** takes the shift that serves an event from it, including the band and the
   rotation.
 - **The board** shows the events in the rows, and the printed sheet prints them above the
-  staff — see [Printing and export](/audiocustoms/WHERE_system/wiki/are-my-people/Print-and-export).
+  staff — see [Printing and export](/audiocustoms/WHERE_system/wiki/Print-and-export).
 
 A day whose events no shift can serve is reported instead of being pushed into a shift: the
 demand of that day names it, and the generator lists the day as unreadable.
