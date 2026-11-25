@@ -30,12 +30,18 @@ finds it, joins it, and works in the same tenants as the first. Nothing is copie
 the products, nothing has to be entered twice.
 
 **One sign-in.** Accounts, rights and tenants are managed once, in
-`Admin → Benutzerverwaltung`, and hold for every product of the installation.
+`Admin → User management`, and hold for every product of the installation.
 
 **One window.** Every product opens the same kind of window: a sidebar with the areas, a
 working area in the middle, a header with the tenant and the signed-in account. Every
-window closes with `Esc`, exactly as its `Abbrechen` does — including the question that
+window closes with `Esc`, exactly as its `Cancel` does — including the question that
 button asks when input would be lost.
+
+**One language.** The interface speaks German or English — `File → Personal settings`,
+`Interface language`, `Automatic (system language)` by default. This manual quotes the
+English labels. Rights, flag codes, department and location names and the column headers of
+the exchange sheets keep their German names: they are data of the installation, not labels
+of the interface.
 
 **The same paths.** `Admin → …` is master data and settings and asks for the
 administrative right. A product's working pages live under their own path and check their
@@ -47,14 +53,14 @@ own right.
    `123456789`. The application asks for a new password on the first sign-in.
 2. **Open the product.** The tiles of the sidebar lead to the working pages; the product
    you are in decides which ones are shown.
-3. **Set up master data.** Departments, positions and locations in
-   `Stammdaten`, articles and addresses in the core.
+3. **Set up master data.** Departments, positions and locations under
+   `Master data → Staff → Departments and positions`; articles and addresses in the core.
 4. **Work.** Everything else is done on the working pages — the article list, the address
    list, the duty plan.
 
 ## Installing a further product
 
-`Admin → Modulverwaltung` shows every product that is compiled into the installation and
+`Admin → Module management` shows every product that is compiled into the installation and
 whether it is installed. Installing one takes effect at once: its menus, pages and fields
 appear, and it uses the database and the tenants that are already there. Removing it hides
 them again — the data stays.

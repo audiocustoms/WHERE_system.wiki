@@ -1,28 +1,28 @@
 # Generating a plan
 
-`Dienstplan generieren` — the green button at the right end of the toolbar — writes a whole
+`Generate duty plan` — the green button at the right end of the toolbar — writes a whole
 period of the plan in one go. It respects every rule of the settings and never overrules a
 decision the planner made by hand.
 
 ## The window
 
-**`Zeitraum`** — three ways to say which days:
+**`Period`** — three ways to say which days:
 
-- `Von` and `Bis` (opens on the days the board shows),
-- `Kalenderwoche` and `Jahr`,
-- `Monat` and `Jahr`.
+- `From` and `To` (opens on the days the board shows),
+- `Calendar week` and `Year`,
+- `Month` and `Year`.
 
 The line below names the resolved period and its length, so the period is visible before
 anything is written.
 
-**`Optionen`** — `Bereits geplante Schichten ersetzen` decides whether the shift cells that
+**`Options`** — `Replace shifts that are already planned` decides whether the shift cells that
 already stand in the period are rebuilt. Without it, everything written by hand stays and
 only the open places are filled.
 
-**`Ergebnis`** — after `Generieren`: how many cells were written, how many stayed unchanged,
+**`Result`** — after `Generate`: how many cells were written, how many stayed unchanged,
 how many were replaced, how many days were checked, how many rows stayed open per day, and
-which days had no readable shift in the disposition. `Fertig` closes the window; the board
-has already read the new plan and the `Ist` hours follow.
+which days had no readable shift in the disposition. `Done` closes the window; the board
+has already read the new plan and the `Actual` hours follow.
 
 ## What it does, in order
 
@@ -33,17 +33,17 @@ has already read the new plan and the `Ist` hours follow.
    before any row gets a second one, so the early and the late shift of a position are
    staffed before one of them is doubled — that is the counter shift: if one Oberbeleuchter
    works late, the other works early or is off. Inside a row the named positions come before
-   `nicht relevant`.
+   `not relevant`.
 3. **It respects the rotation**: an employee in a running block keeps that band and is left
    for the other one, so a row that somebody else could fill does not force a switch. In the
    last days of a block it may switch, if the row cannot be staffed otherwise — the rest
    period still has to hold.
 4. **It keeps the apprentice rule**: apprentices are planned after the regular employees,
    only into apprentice shifts, and only into a day that already has a colleague.
-5. **A Zwischenschicht stands in** where the band's own shift cannot be staffed at all —
+5. **An intermediate shift stands in** where the band's own shift cannot be staffed at all —
    only when it covers at least half of the row's window.
-6. **It leaves out what the settings exclude**: a house with `Meister benötigt` off, an
-   employee with `nicht automatisch disponierbar`, a position the shift excludes, a holiday
+6. **It leaves out what the settings exclude**: a house with `Foreman needed` off, an
+   employee with `not automatically schedulable`, a position the shift excludes, a holiday
    while holiday work is off, Sunday work while it is off, a house whose sub-department has
    nobody on staff.
 7. **It writes the free days.** After the demand, every day of the period without a cell
@@ -57,23 +57,26 @@ has already read the new plan and the `Ist` hours follow.
 
 ## What it leaves open
 
-A place the generator cannot fill is a **gap**, and the window lists it per day with its
-reason:
+A place the generator cannot fill stays open, and the window lists the days with open
+places:
 
-| Reason | Meaning |
-| --- | --- |
-| `no_employee` | nobody is free or fits the rules |
-| `subdepartment` | nobody of the house's sub-department is on staff |
-| `holiday` | the day is a holiday and holiday work is off |
+```
+Still open: 7 places on 4 days.
+   Mon 2 Nov 2026        2 open
+   Thu 5 Nov 2026        1 open
+```
 
 A gap is a report, not an error: the planner fills it by hand, which is often the right
-answer for a scarce position.
+answer for a scarce position. Why a place stayed open is usually visible on the day itself
+— nobody free, nobody of the house's sub-department on staff, a holiday, or a rule that
+does not allow another duty.
 
 ## What it never touches
 
-- Cells written by hand stay, unless `Bereits geplante Schichten ersetzen` is ticked — and
+- Cells written by hand stay, unless `Replace shifts that are already planned` is ticked — and
   even then only the worked shift cells are rebuilt.
-- Sick days, vacation and free time windows are never touched, not even with `ersetzen`.
+- Sick days, vacation and free time windows are never touched, not even with `Replace
+  shifts that are already planned`.
 - Notes under a cell stay.
 - A day that already carries a cell — a free day written by hand included — is not planned
   onto: a person set aside by hand stays aside.

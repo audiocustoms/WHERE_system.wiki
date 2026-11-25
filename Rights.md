@@ -5,17 +5,18 @@ personnel area, in two separate department scopes.
 
 ## The rights of the module
 
-They are given in `Admin → Benutzerverwaltung`, on the groups of an account
-(`Einstellungen: Gruppenrechte`):
+They are given in `Admin → User management`, on the groups of an account
+(`Settings: group rights`). The names of the rights are entries of the rights tree and stay
+German in the English interface; the English meaning stands beside them:
 
 | Right | What it opens |
 | --- | --- |
-| `Personal lesen` | the employee list, the employee mask (without personal data) |
-| `Personal editieren` | creating, changing and deleting employees, writing a cell of the plan, the import |
+| `Personal lesen` (read staff) | the employee list, the employee mask (without personal data) |
+| `Personal editieren` (edit staff) | creating, changing and deleting employees, writing a cell of the plan, the import |
 | personal data | birth date, place of birth, address, social security and tax number |
-| `Personaldispo lesen` | the duty board, the master-data lists, the calendars |
-| `Personaldispo anlegen` | new shifts, new list entries |
-| `Personaldispo editieren` | changing and deleting them, the disposition, the generator |
+| `Personaldispo lesen` (read scheduling) | the duty board, the master-data lists, the calendars |
+| `Personaldispo anlegen` (create scheduling) | new shifts, new list entries |
+| `Personaldispo editieren` (edit scheduling) | changing and deleting them, the disposition, the generator |
 | `Administrative Einstellungen` | everything — the administration is never restricted |
 
 An account without the read right of the board lands on the employee list when the product
@@ -23,8 +24,8 @@ starts.
 
 ## The department scopes
 
-`Einstellungen: Gruppenrechte` carries **two** blocks `Abteilungen`, one for `Personal` and
-one for `Personal-Disposition`. Each one has `+ Abteilung hinzufügen` with `alle` and the
+`Settings: group rights` carries **two** blocks `Departments`, one for `Personal` and
+one for `Personal-Disposition`. Each one has `+ Add department` with `all` and the
 departments of the master data.
 
 Why two: the personnel file and the plan are different work. A department head may maintain
@@ -48,8 +49,8 @@ dispatcher sees and plans the shifts that belong to their departments and those 
 to none. The houses of the board follow their sub-departments: a location belongs to the
 department of the sub-department that works there, and a location without a sub-department
 belongs to nobody, so a restricted dispatcher does not see it. The generator plans only
-these people and only these shifts, an `ersetzen` clears only their month, and a reset
-clears only their month.
+these people and only these shifts, `Replace shifts that are already planned` clears only
+their month, and a reset clears only their month.
 
 Master data — departments, positions, locations, flags and the rules of the planning — stay
 reachable for a dispatcher: they are the tool of the disposition. The order of the shifts and
@@ -58,20 +59,20 @@ the rules themselves stay with the administration.
 ## What a read-only account sees
 
 A group that may only read sees the pages, the masks and the panels — without the buttons
-that change something, without `Import / Export`, without `Dienstplan generieren` and
-without `Drucken`'s corrections. The board itself stays readable.
+that change something, without `Import / Export`, without `Generate duty plan` and
+without `Print`'s corrections. The board itself stays readable.
 
 ## Emptying a month
 
-`Admin → Module → WHERE - are my people?` (`/admin/modules/people`) carries two resets. Each
+`Admin → Modules → WHERE - are my people?` (`/admin/modules/people`) carries two resets. Each
 one first asks for the month:
 
 | Option | What it removes |
 | --- | --- |
-| `Schichten zurücksetzen` | every shift, free time window and vacation of that month — free days included. Sick days stay: they are a record of the personnel file, not a part of the plan |
-| `Dispo zurücksetzen` | every event of that month |
+| `Reset shifts` | every shift, free time window and vacation of that month — free days included. Sick days stay: they are a record of the personnel file, not a part of the plan |
+| `Reset disposition` | every event of that month |
 
-The page names the result (`12 Schichten im November 2026 entfernt.`). A month without
+The page names the result (`12 shifts removed in November 2026.`). A month without
 events takes the same disposition file again afterwards, so a corrected import needs no
 extra step.
 

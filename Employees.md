@@ -4,13 +4,13 @@ The personnel file: who works in the house, in which department, with which cont
 
 ## The list
 
-`Personal` (`/people`) is built like every list of the application.
+`Staff` (`/people`) is built like every list of the application.
 
 - **Left:** the filters — active and inactive, and the departments.
 - **Middle:** the list with its quick search. It shows the personnel number, the name
   (last name and the first name as an initial), department, sub-department, position and
   the remaining vacation days.
-- **Right:** `Mitarbeiter +` creates a new employee.
+- **Right:** `Employee +` creates a new employee.
 
 The list opens sorted by personnel number, ascending. A click on a column header sorts
 ascending or descending; empty values come last, numbers are compared as numbers. A click
@@ -27,21 +27,21 @@ The mask has three tabs.
 **Person** — name, title, birth date and place, nationality, marital status, address,
 e-mail, telephone and mobile.
 
-**Beschäftigung** — entry and exit, employment type, weekly hours, the working days per
-week (1–7), the vacation days of the year (0–366, shown in the list as `Resturlaub`),
+**Employment** — entry and exit, employment type, weekly hours, the working days per
+week (1–7), the vacation days of the year (0–366, shown in the list as `Vacation left`),
 department, sub-department, position, location, cost centre, the supervisor and a note.
 
-`Abteilung`, `Unterabteilung`, `Position` and `Standort` are selections over the master
+`Department`, `Sub-department`, `Position` and `Location` are selections over the master
 data, in the order maintained there, with `—` for "none"
 ([master data](/audiocustoms/WHERE_system/wiki/Master-data)). A value that no longer stands in the master
 data stays selectable, so opening and saving the mask never drops it.
 
-Above the `Status` switch sits `Mitarbeiterart` / `Auszubildende/r` — it decides whether
-the apprentice rule of the duty plan applies to this person. Below `aktiv` sits
-`Disposition` with `nicht automatisch disponierbar`: ticked, the generator leaves this
+Above the `Status` switch sits `Employee kind` / `Apprentice` — it decides whether
+the apprentice rule of the duty plan applies to this person. Below `active` sits
+`Scheduling` with `not automatically schedulable`: ticked, the generator leaves this
 person out. Planning them by hand on the board is unaffected.
 
-**Qualifikationen** — a free list of qualifications per employee, deduplicated regardless
+**Qualifications** — a free list of qualifications per employee, deduplicated regardless
 of upper and lower case.
 
 The mask checks itself before saving: first and last name are mandatory, the e-mail needs
@@ -62,7 +62,7 @@ right out deliberately — it is the only place where this data is visible.
 ## The personnel number
 
 The number comes from the number series of the installation, is suggested by the mask from
-`1001` upwards and also appears under `Admin → Nummernkreisläufe`. You may type your own
+`1001` upwards and also appears under `Admin → Number series`. You may type your own
 number; the series continues after the highest one used (a `P-1001` counts as 1001), so
 the same number is not offered twice. If the field stays empty, the application assigns the
 next number when it saves.
@@ -70,7 +70,7 @@ next number when it saves.
 ## Employee and account
 
 An employee can be the person behind an account of the user administration. In
-`Admin → Benutzerverwaltung` the row `Mitarbeiterliste` appears below `Anmeldename` as soon
+`Admin → User management` the row `Employee list` appears below `Login name` as soon
 as the personnel product is installed. Picking an employee fills the mask: the login name
 as *first letter of the first name, dot, last name* (`m.apolloni`), the full name, the user
 short name from the initials, the function from the position, telephone, mobile and e-mail.
@@ -78,7 +78,7 @@ One account belongs to one employee; a second employee that names the same accou
 over from the first. Deleting the account takes the link away too — the personnel file
 itself stays.
 
-An account that is not linked to anybody shows `Benutzer nicht mit Personal verlinkt`.
+An account that is not linked to anybody shows `User not linked to staff`.
 
 ## Handing the file on
 
