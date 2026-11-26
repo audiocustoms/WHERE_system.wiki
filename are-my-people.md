@@ -11,7 +11,7 @@ of them, and they need none of it.
 | Page | Path | What it is for |
 | --- | --- | --- |
 | `Staff` | `/people` | the employee list and the employee mask |
-| `Duty plan` | `/people/schedule` | the duty board: employees × days |
+| `Schedule` | `/people/schedule` | the duty board: employees × days |
 | `Master data → Staff → Departments and positions` | `/people/lists` | departments, sub-departments, positions and locations |
 | `Master data → Staff → Duty plan` | `/people/planning` | the shift catalogue, the planning rules, the holiday import |
 | `Admin → Modules → WHERE - are my people?` | `/admin/modules/people` | emptying a month of the module's data |
@@ -19,7 +19,7 @@ of them, and they need none of it.
 The two `Master data` pages are maintained once and used by everything else. The two
 working pages are where the work happens.
 
-Two entries carry the name `Duty plan`: the tile on the toolbar opens the board
+Two entries carry the name `Schedule`: the tile on the toolbar opens the board
 (`/people/schedule`), the entry under `Master data → Staff` the settings
 (`/people/planning`).
 

@@ -1,6 +1,6 @@
 # Questions and problems
 
-## I do not see `Staff` or `Duty plan`
+## I do not see `Staff` or `Schedule`
 
 The product is not installed, or the account has no right for it. `Admin → Module management`
 shows whether `WHERE - are my people?` is installed; the rights are in
@@ -46,7 +46,7 @@ placed by hand is the planner's decision.
 
 ## The generator leaves rows open
 
-The result of `Generate duty plan` names how many places stayed open and on which days
+The result of `Generate schedule` names how many places stayed open and on which days
 (`Still open: 7 places on 4 days.`). Why a place stayed open is usually visible on the day
 itself:
 

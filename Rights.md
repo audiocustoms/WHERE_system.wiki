@@ -59,7 +59,7 @@ the rules themselves stay with the administration.
 ## What a read-only account sees
 
 A group that may only read sees the pages, the masks and the panels — without the buttons
-that change something, without `Import / Export`, without `Generate duty plan` and
+that change something, without `Import / Export`, without `Generate schedule` and
 without `Print`'s corrections. The board itself stays readable.
 
 ## Emptying a month

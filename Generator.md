@@ -1,6 +1,6 @@
 # Generating a plan
 
-`Generate duty plan` — the green button at the right end of the toolbar — writes a whole
+`Generate schedule` — the green button at the right end of the toolbar — writes a whole
 period of the plan in one go. It respects every rule of the settings and never overrules a
 decision the planner made by hand.
 

@@ -58,7 +58,7 @@ hand, not copied.
 `<position>` row asking for 2 and a `not relevant` row asking for 1 are both filled by a
 shift of three people of that position. Under such a row the window names the employee with
 the fewest hours of the month who is still free that day — `Suggestion (fewest hours)`. It
-is a hint, not an assignment: only `Generate duty plan` writes a cell without a click.
+is a hint, not an assignment: only `Generate schedule` writes a cell without a click.
 
 A row that a house binds carries its location as a small chip next to the position
 (`<position> · <location>`) — the sub-department of that house is then the only one who can

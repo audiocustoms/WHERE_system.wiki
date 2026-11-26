@@ -18,7 +18,7 @@ planner writes the apprentice's days before the rest of the plan.
 
 ## The sheet
 
-`Print duty plan` prints **one month** — the month of the board — and asks for the paper
+`Print schedule` prints **one month** — the month of the board — and asks for the paper
 only: `A3 landscape` by default, also `A3 portrait`, `A4 landscape` and `A4 portrait`.
 
 The window shows the pages as a preview with the paper, and hands them to the print dialog
@@ -74,7 +74,7 @@ The scopes are the same files that can be imported again — see
 
 ## Sending the plan to the staff
 
-Under the import block sits `ICS` with `Send personal duty plan`. It lists the people
+Under the import block sits `ICS` with `Send personal schedule`. It lists the people
 of the view that carry an e-mail address; a checkmark chooses them, `Send` mails each one
 their own calendar of the month.
 

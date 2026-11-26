@@ -1,6 +1,6 @@
 # The duty plan
 
-`Duty plan` in the sidebar opens the board (`/people/schedule`): the active employees as
+`Schedule` in the sidebar opens the board (`/people/schedule`): the active employees as
 rows, the days of a month as columns. It is where the month is planned, corrected and
 checked.
 
@@ -24,7 +24,7 @@ always shows **one month**.
   print, PDF, XLSX and CSV are always complete.
 - `Sticky | Scroll` decides whether the disposition rows stay under the dates while the
   staff scrolls (`Sticky`) or scroll with it (`Scroll`). The choice is remembered.
-- `Import / Export`, `Print` and `Generate duty plan` sit on the right — see
+- `Import / Export`, `Print` and `Generate schedule` sit on the right — see
   [Exchanging a month](/audiocustoms/WHERE_system/wiki/Month-exchange),
   [Printing and export](/audiocustoms/WHERE_system/wiki/Print-and-export) and
   [Generating a plan](/audiocustoms/WHERE_system/wiki/Generator).
@@ -51,7 +51,7 @@ in three columns — `Target`, `Actual` and `+/−` — and below the name stand
   (`Plus/minus hours count from`) to the shown month.
 
 A line under the name names the three values once (`Target hours of the month`,
-`Actual hours per duty plan`, `Plus or minus hours since the start of the hours account`).
+`Actual hours per schedule`, `Plus or minus hours since the start of the hours account`).
 
 **The order of the rows** is arranged by hand: the name cell is a handle. Dragging a row
 onto another puts the employee in front of it or behind it — the half of the row the pointer
@@ -87,7 +87,7 @@ A shift the rotation forbids is greyed out in the menu and marked `· stays (14 
 shift that excludes the employee's position is marked `· Position excluded`.
 
 **Under the shift sits the note of the cell** — one free line per filled cell, up to 200
-characters (`Swap with a colleague`, `drives the bus`, `induction`). It is saved when the
+characters (`<note>`). It is saved when the
 field is left or with `Enter`, it stays with the day when the shift changes and it goes away
 with the cell. The generator never overwrites a note.
 
