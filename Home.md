@@ -35,7 +35,8 @@ the products, nothing has to be entered twice.
 **One window.** Every product opens the same kind of window: a sidebar with the areas, a
 working area in the middle, a header with the tenant and the signed-in account. Every
 window closes with `Esc`, exactly as its `Cancel` does — including the question that
-button asks when input would be lost.
+button asks when input would be lost. Closing the application (`File → Quit`, `Ctrl+Q`)
+asks once as well: `Really quit the application?`
 
 **One language.** The interface speaks German or English — `File → Personal settings`,
 `Interface language`, `Automatic (system language)` by default. This manual quotes the

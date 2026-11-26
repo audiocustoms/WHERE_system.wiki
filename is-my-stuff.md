@@ -32,6 +32,32 @@ Most fields are master data and are maintained in the admin area: `Admin → Art
 for the groups, units and fields the masks offer, `Admin → Stock & storage locations`
 for the warehouses and their places.
 
+## Stock
+
+The `Stock` menu carries four pages of its own, all of them readable with the article
+read right:
+
+**`Stock value`** (`/stock-value`) — what the stock is worth. One line per article and
+warehouse with `Quantity` and `Value`, filtered by `All warehouses` or a single one; the
+foot of the table adds up the value, and `Product group` groups the lines the way the
+articles are grouped.
+
+**`Procurement`** (`/procurement`) — what should be reordered. The page reads the
+`Consumption` of a period (`30`, `90` or `365` days), compares it with the stock of a
+warehouse and suggests what to order. A tick chooses the lines, `Order …` turns them into
+purchase orders — one per supplier.
+
+**`Purchase orders`** (`/purchase-orders`) — the orders themselves, filtered by `Status`
+(`All`, `open`, `closed`, `cancelled`). An order takes a supplier, a number from the number
+series and one line per article with quantity and price; lines can be added and removed.
+`Close` books the goods as received, `Cancel the order` ends it without a booking.
+
+**`Stocktake`** (`/stocktaking`) — counting. `Start stocktake` creates one for a
+`<warehouse>` on a date and copies every line that stands in it; the state goes `running`,
+`closed` or `cancelled`. Every line carries the quantity the system holds and a field for
+the `Counts`, with `counted by` and a note. `Finish stocktake` books the `Difference` of
+every line as a correction, `Cancel stocktake` ends it without booking.
+
 ## Addresses
 
 `Addresses` opens the address list; `Address +` creates a new one. The mask carries the
